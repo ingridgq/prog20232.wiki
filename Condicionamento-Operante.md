@@ -1,0 +1,1 @@
+O projeto Condicionamento Operante tem como objetivo automatizar uma caixa de Skinner para experimentos com saguis. A ideia é que a recompensa seja liberada no momento apropriado para maior eficiência no treino discriminatório. 
